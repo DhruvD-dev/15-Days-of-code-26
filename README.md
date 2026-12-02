@@ -691,3 +691,15 @@ Studied from lectures of striver graph theory  and learnt about <br>
    <li>How to find loop in directed graph </li>
 </ul> <br>
 <hr>  
+
+<h1>WINTER 15 DAYS OF CODE </h1>
+
+### DAY-1] 02|12|2026
+
+<h5>Development</h5>
+Learnt to make REST structre using mavern project , to handle requests of GET,PUT,POST,DELETE in MVC styled architecture.Also about usage of POSTMAN for testing the request part.
+<br>
+
+<h5>CodeChef</h5>
+Attended the Starters series contest , was able to solve 5/8 questions for a rank of 1003/14k. <br>
+<hr>
