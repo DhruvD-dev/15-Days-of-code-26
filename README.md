@@ -703,3 +703,18 @@ Learnt to make REST structre using mavern project , to handle requests of GET,PU
 <h5>CodeChef</h5>
 Attended the Starters series contest , was able to solve 5/8 questions for a rank of 1003/14k. <br>
 <hr>
+
+### DAY-2] 03|12|2026
+
+<h5>Development</h5>
+Learnt about need and usage of ORM tools along with JPA .
+Learnt to use an ORM called Hibernate.
+Created a minor CRUD based REST project involving hibernate principles.
+Tested the project using Postman.
+
+The SS shows , first POST request on url:<br>
+http://localhost:8080/hibernate/api/alien <br>
+
+later get request on url:<br>
+http://localhost:8080/hibernate/api/alien/105<br>
+where 105 is Path Parameter
