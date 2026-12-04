@@ -718,3 +718,15 @@ http://localhost:8080/hibernate/api/alien <br>
 later get request on url:<br>
 http://localhost:8080/hibernate/api/alien/105<br>
 where 105 is Path Parameter
+<hr>
+
+### DAY-3] 04|12|2026
+
+<h5>Development</h5>
+Started with Spring Framework about the concepts of Dependency Injection. <br>
+Types of Depenedency Injections.<br>
+Differences between spring framework and spring boot <br>
+
+Different annotations of spring boot <br>
+Autowired,component,primary,qualifier. Also beans in spring framwork<br>
+<hr>
