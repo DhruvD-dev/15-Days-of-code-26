@@ -730,3 +730,16 @@ Differences between spring framework and spring boot <br>
 Different annotations of spring boot <br>
 Autowired,component,primary,qualifier. Also beans in spring framwork<br>
 <hr>
+
+
+### DAY-4] 05|12|2026
+
+<h5>Development</h5>
+Learnt to develop some basic model of REST API using spring boot<br>
+Also got to know about varied spring dependencies like spring jpa,spring auth.<br>
+
+<h5>LeetCode<h5>
+Attempted Biweekly Contest. <br>
+Solved 3/4 questions  , also solved the last one but instead of taking keyword subsequence , i solved it for subarray , so ultimately it left unsolved.<br>
+
+<hr>
