@@ -743,3 +743,12 @@ Attempted Biweekly Contest. <br>
 Solved 3/4 questions  , also solved the last one but instead of taking keyword subsequence , i solved it for subarray , so ultimately it left unsolved.<br>
 
 <hr>
+
+
+### DAY-5] 06|12|2026
+
+<h5>Development</h5>
+Learnt more related to spring framework , more detailed about JDBC when taking with JPA , when taking with spring and without spring .
+
+<h5>LeetCode</h5>
+Gave the weekly contest ,Really bad performance. 1/4 solved , solved 2 more but TLE on last few cases so at the end unsolved... 11k/30k .
