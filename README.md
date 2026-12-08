@@ -752,3 +752,13 @@ Learnt more related to spring framework , more detailed about JDBC when taking w
 
 <h5>LeetCode</h5>
 Gave the weekly contest ,Really bad performance. 1/4 solved , solved 2 more but TLE on last few cases so at the end unsolved... 11k/30k .
+
+<hr>
+
+### DAY-6 and 7  )  07|12|2026 + 08|12|2026
+
+<h5>development</h5>
+Learnt different spring dependencies , learnt to connect frontend and backend using apis,.<br>
+Created a frontend using AI , and then connected manually using backend to make it a functional website.<br>
+Also started with spring security and authentication along with OWASP 10.<br>
+<hr>
