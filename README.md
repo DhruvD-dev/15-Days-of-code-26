@@ -762,3 +762,13 @@ Learnt different spring dependencies , learnt to connect frontend and backend us
 Created a frontend using AI , and then connected manually using backend to make it a functional website.<br>
 Also started with spring security and authentication along with OWASP 10.<br>
 <hr>
+
+
+### DAY-8] 09|12|2026
+
+<h5>Development</h5>
+Focused more on learning spring security , cros , getting session id , getting token , authentication , generating filters.<br>
+
+<h5>CodeChef</h5>
+Gave the contest starters series , solved 3 questions in DIV 3 , 
+lost rating overall.<br>
