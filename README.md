@@ -772,3 +772,19 @@ Focused more on learning spring security , cros , getting session id , getting t
 <h5>CodeChef</h5>
 Gave the contest starters series , solved 3 questions in DIV 3 , 
 lost rating overall.<br>
+
+<hr>
+
+### DAY-9] 10|12|2026
+
+Development::
+More Spring security conepts , Also revision of previous concepts.<br>
+Spring security is really a hard part and hence is taking a lot more time to understand as it involves many interfaces to deal with and again many random classes whose objects are passed into the interface which is implemented by them.<br>
+
+### DAY-10] 11|12|2026
+
+<h5>Development</h5>
+Continued learning of spring securities, about managing all interfaces of securityfilter chain , authentication manager , JWT feature etc.<br>
+
+<h5>CodeForces</h5>
+Attempted Div 3 Contest , was able to solve only 4/7 problems , with a final rank of 5703/26k <br>
