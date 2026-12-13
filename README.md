@@ -788,3 +788,13 @@ Continued learning of spring securities, about managing all interfaces of securi
 
 <h5>CodeForces</h5>
 Attempted Div 3 Contest , was able to solve only 4/7 problems , with a final rank of 5703/26k <br>
+<hr>
+
+
+### DAY-11 and 12] 12|12|2026  & 12|12|2026
+<h5>Development</h5>
+Completed understanding Spring security , JWT and Oauth2 Login using google and github<br>
+Started implementing the spring security feature in the original project of products <br>
+
+Also Started with learning JS for beginning with frontend part<br>
+<hr>
