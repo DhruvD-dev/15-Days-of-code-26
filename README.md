@@ -791,7 +791,7 @@ Attempted Div 3 Contest , was able to solve only 4/7 problems , with a final ran
 <hr>
 
 
-### DAY-11 and 12] 12|12|2026  & 12|12|2026
+### DAY-11 and 12] 12|12|2026  & 13|12|2026
 <h5>Development</h5>
 Completed understanding Spring security , JWT and Oauth2 Login using google and github<br>
 Started implementing the spring security feature in the original project of products <br>
