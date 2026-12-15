@@ -798,3 +798,12 @@ Started implementing the spring security feature in the original project of prod
 
 Also Started with learning JS for beginning with frontend part<br>
 <hr>
+
+
+### DAY-13 & 14] 14|12|2026 & 15|12|2026
+<h5> Development</h5>
+Studied more of javascript from channel Chai Aur Code <br>
+Introduced JWT and token system in the project in backend , that is user doesnt need to login again and again at every differnt url , one login leads to generation of token  which is used to identify the user.<br>
+
+<h5>CodeForces</h5>
+Atttended Div 2 on codeforces , was able to solve only 1 question and that too took 1.5 hr<br>
