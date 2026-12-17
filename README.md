@@ -807,3 +807,16 @@ Introduced JWT and token system in the project in backend , that is user doesnt 
 
 <h5>CodeForces</h5>
 Atttended Div 2 on codeforces , was able to solve only 1 question and that too took 1.5 hr<br>
+
+<hr>
+
+
+### DAY-15] 16|12|2026
+
+<h5>Learning</h5>
+Saw more javascript videos , and learnt more concepts. <br>
+
+<h5>Codechef</h5>
+Gave starter series contest and overall solved 4 question of div 4, and at end entered div 3 with rating 1418 <br>
+
+<hr>
